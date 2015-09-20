@@ -1,19 +1,24 @@
 What is an object?
+
 Object: Objects have states and behaviors.Objects are key to understanding object-oriented technology.
 You can look around you now and see many examples of real-world objects.Real-world objects share two characteristics: They all have state and behavior
 Example:
  A dog has states - color, name, breed as well as behaviors -wagging, barking, eating. An object is an instance of a class.
 
 What is class?
+
 Class - A class can be defined as a template/blue print that describes the behaviors/states that object of its type support.A class is a blue print from which individual objects are created.A class is a blue print from which individual objects are created.
 
 ***Local variables:**
+
  Variables defined inside methods, constructors or blocks are called local variables.
 
 *** Instance variables:**
+
  Instance variables are variables within a class but outside any method.
 
 *** Class variables:**
+
  Class variables are variables declared with in a class, outside any method, with the static keyword.
 
                         **Difference Between Class And Object:**
