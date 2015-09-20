@@ -6,28 +6,37 @@ Example:
 
 What is class?
 Class - A class can be defined as a template/blue print that describes the behaviors/states that object of its type support.A class is a blue print from which individual objects are created.A class is a blue print from which individual objects are created.
+
 ***Local variables:**
  Variables defined inside methods, constructors or blocks are called local variables.
+
 *** Instance variables:**
  Instance variables are variables within a class but outside any method.
+
 *** Class variables:**
  Class variables are variables declared with in a class, outside any method, with the static keyword.
-**Difference Between Class And Object:**
 
-   **Object**                                                    ** Class**
+                        **Difference Between Class And Object:**
 
-  **Object is an instance of a class.                      Class is a blueprint or template from 
-                                                            which objects are create.
+                                                   
+ **Object** 
+ Object is an instance of a class.                      
+ Object is a real world entity such                      
+ as pen, laptop, mobile, bed,keyboard,
+ mouse, chair etc.
+ Object is a physical entity.                            
+ Object is created through new keyword mainly e.g.       .
+ Student s1=new Student();    
+ Object is created many times as per requirement.         
+ 
+** Class **   
+ Class is a blueprint or template from which objects are create.
+ Class is declared once.
+ Class is decleared with class veriable{}.
+ Class is a logical entity.
+ Class is a group of similar objects.                          
 
- **Object is a real world entity such                      Class is a group of similar objects.
- **as pen, laptop, mobile, bed,keyboard,
- **mouse, chair etc.
-
- **Object is a physical entity.                            Class is a logical entity.                          
-
- **Object is created through new keyword mainly e.g.       Class is decleared with class veriable{}.
- **Student s1=new Student();    
- **Object is created many times as per requirement.         Class is declared once.                   
+              
 
 **Difference Between Primitive And Non-Primitive Data Type:
 
