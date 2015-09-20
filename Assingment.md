@@ -25,20 +25,30 @@ Class - A class can be defined as a template/blue print that describes the behav
 
                                                    
  **Object** 
- Object is an instance of a class.                      
+ 
+Object is an instance of a class.                      
+
  Object is a real world entity such                      
  as pen, laptop, mobile, bed,keyboard,
  mouse, chair etc.
+
  Object is a physical entity.                            
+
  Object is created through new keyword mainly e.g.       .
  Student s1=new Student();    
+
  Object is created many times as per requirement.         
  
 ** Class **   
+
  Class is a blueprint or template from which objects are create.
+
  Class is declared once.
+
  Class is decleared with class veriable{}.
+
  Class is a logical entity.
+
  Class is a group of similar objects.                          
 
               
